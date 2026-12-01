@@ -1,4 +1,4 @@
-### Hi there, I am Anass Aka - *rocker_bell8*
+### Hi there, I am Anass Aka - *rocker-bell*
 
 Here are some ideas to get you started:
 
